@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-02",
-  "displayDate": "Wednesday, December 2, 2026",
-  "contentDate": "2026-12-01",
+  "date": "2026-12-03",
+  "displayDate": "Thursday, December 3, 2026",
+  "contentDate": "2026-12-02",
   "sports": [
     {
       "name": "Atlanta Braves",
@@ -132,17 +132,9 @@
         },
         {
           "name": "Basketball",
-          "games": [
-            {
-              "away": "Texas Longhorns",
-              "awayScore": "77",
-              "home": "Louisville Cardinals",
-              "homeScore": "64",
-              "status": "Final",
-              "source": "ESPN",
-              "url": "https://www.espn.com/https://www.espn.com/mens-college-basketball/game/_/gameId/401906870/texas-louisville"
-            }
-          ],
+          "games": [],
+          "offSeason": true,
+          "offSeasonNote": "No game for this program yesterday. Meaningful developments are still monitored.",
           "standings": {
             "title": "Basketball standings",
             "headers": [
@@ -260,6 +252,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-02T03:14:48.170129-06:00",
+  "generatedAt": "2026-12-03T06:48:40.492864-06:00",
   "generator": "Coleman Times free automation"
 }
