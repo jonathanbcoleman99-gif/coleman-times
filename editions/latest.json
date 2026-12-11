@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-09",
-  "displayDate": "Wednesday, December 9, 2026",
-  "contentDate": "2026-12-08",
+  "date": "2026-12-10",
+  "displayDate": "Thursday, December 10, 2026",
+  "contentDate": "2026-12-09",
   "sports": [
     {
       "name": "Atlanta Braves",
@@ -132,17 +132,9 @@
         },
         {
           "name": "Basketball",
-          "games": [
-            {
-              "away": "Jackson State Tigers",
-              "awayScore": "41",
-              "home": "Texas Longhorns",
-              "homeScore": "83",
-              "status": "Final",
-              "source": "ESPN",
-              "url": "https://www.espn.com/https://www.espn.com/mens-college-basketball/game/_/gameId/401906871/jackson-st-texas"
-            }
-          ],
+          "games": [],
+          "offSeason": true,
+          "offSeasonNote": "No game for this program yesterday. Meaningful developments are still monitored.",
           "standings": {
             "title": "Basketball standings",
             "headers": [
@@ -260,6 +252,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-09T19:37:23.232450-06:00",
+  "generatedAt": "2026-12-10T21:44:59.072889-06:00",
   "generator": "Coleman Times free automation"
 }
