@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-27",
-  "displayDate": "Sunday, December 27, 2026",
-  "contentDate": "2026-12-26",
+  "date": "2026-12-28",
+  "displayDate": "Monday, December 28, 2026",
+  "contentDate": "2026-12-27",
   "sports": [
     {
       "name": "Atlanta Braves",
@@ -252,6 +252,6 @@
       }
     ]
   },
-  "generatedAt": "2026-12-27T11:27:21.930160-06:00",
+  "generatedAt": "2026-12-28T15:00:14.330609-06:00",
   "generator": "Coleman Times free automation"
 }
